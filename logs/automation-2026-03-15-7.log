@@ -1,0 +1,45 @@
+12:01:49.964 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:01:50.032 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:01:50.124 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:01:50.124 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:01:50.132 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:01:50.254 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:01:50.256 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:01:50.258 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:01:50.339 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:01:50.346 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:01:50.351 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:01:50.436 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:01:50.438 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:01:50.439 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:01:50.475 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:01:50.477 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:01:50.477 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:01:50.507 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:01:50.509 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:01:50.509 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:01:50.544 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:01:50.546 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:01:50.547 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:01:50.621 [main] INFO  testCases.TC003_LoginDDT - *****Staring TC_003_LoginDDT*****
+12:01:56.064 [main] INFO  testCases.TC003_LoginDDT - *****Finished TC_003_LoginDDT*****
+12:01:56.072 [main] INFO  testCases.TC003_LoginDDT - *****Staring TC_003_LoginDDT*****
+12:02:01.577 [main] INFO  testCases.TC003_LoginDDT - *****Finished TC_003_LoginDDT*****
+12:02:01.581 [main] INFO  testCases.TC003_LoginDDT - *****Staring TC_003_LoginDDT*****
+12:02:07.776 [main] INFO  testCases.TC003_LoginDDT - *****Finished TC_003_LoginDDT*****
+12:02:07.780 [main] INFO  testCases.TC003_LoginDDT - *****Staring TC_003_LoginDDT*****
+12:02:21.547 [main] INFO  testCases.TC003_LoginDDT - *****Finished TC_003_LoginDDT*****
+12:02:21.552 [main] INFO  testCases.TC003_LoginDDT - *****Staring TC_003_LoginDDT*****
+12:02:27.167 [main] INFO  testCases.TC003_LoginDDT - *****Finished TC_003_LoginDDT*****
+12:02:27.172 [main] INFO  testCases.TC003_LoginDDT - *****Staring TC_003_LoginDDT*****
+12:02:41.931 [main] INFO  testCases.TC003_LoginDDT - *****Finished TC_003_LoginDDT*****
+14:30:19.629 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Automation\SeleniumWebDriver\OpencartV1.0\grouping.xml"
+14:30:20.903 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Automation\SeleniumWebDriver\OpencartV1.0\grouping.xml
+
+14:30:32.586 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+14:30:33.271 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+14:30:34.140 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+14:30:34.158 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+14:30:37.586 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+14:30:37.694 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****

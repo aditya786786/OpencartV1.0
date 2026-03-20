@@ -1,0 +1,48 @@
+08:38:57.011 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+08:38:57.629 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+08:38:58.616 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+08:38:58.708 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+08:39:01.317 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+08:39:01.364 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed...
+08:39:01.364 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs..
+08:48:40.707 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+08:48:41.047 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+08:48:42.023 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+08:48:42.030 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+08:48:44.652 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+08:48:44.706 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+10:12:24.560 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+10:12:24.945 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+10:12:25.678 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+10:12:25.694 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+10:12:27.468 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+10:12:27.515 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+10:13:25.421 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+10:13:25.827 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+10:13:26.599 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+10:13:26.602 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+10:13:28.468 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+10:13:28.504 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+10:20:42.050 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+10:20:42.445 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+10:20:43.623 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+10:20:43.631 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+10:20:45.701 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+10:20:45.758 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+10:20:51.909 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+10:20:52.525 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+10:20:53.957 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+10:20:53.962 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+10:20:56.043 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+10:20:56.085 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+10:22:09.800 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+10:22:10.051 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+10:22:11.251 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+10:22:11.360 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+10:22:12.768 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+10:22:12.887 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+10:22:12.907 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+10:22:12.910 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+10:22:16.969 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+10:22:17.068 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+10:22:17.238 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..

@@ -1,0 +1,55 @@
+21:27:13.281 [main] INFO  testCases.TC002_LoginTest - *****Starting TC_002_LoginTest*****
+21:27:15.219 [main] INFO  testCases.TC002_LoginTest - *****Finished TC_002_LoginTest******
+21:29:40.849 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Automation\SeleniumWebDriver\OpencartV1.0\master.xml"
+21:29:41.842 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Automation\SeleniumWebDriver\OpencartV1.0\master.xml
+
+21:30:06.957 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+21:30:07.292 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+21:30:13.476 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+21:30:13.574 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+21:30:18.391 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+21:30:18.460 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed...
+21:30:18.461 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs..
+21:30:23.531 [main] INFO  testCases.TC002_LoginTest - *****Starting TC_002_LoginTest*****
+21:32:24.985 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Automation\SeleniumWebDriver\OpencartV1.0\test-output\testng-failed.xml"
+21:32:25.834 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Automation\SeleniumWebDriver\OpencartV1.0\test-output\testng-failed.xml
+
+21:32:30.888 [main] INFO  testCases.TC002_LoginTest - *****Starting TC_002_LoginTest*****
+21:32:33.283 [main] INFO  testCases.TC002_LoginTest - *****Finished TC_002_LoginTest******
+21:32:37.063 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+21:32:37.154 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+21:32:37.588 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+21:32:37.595 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+21:32:39.602 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+21:32:39.641 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+10:48:21.598 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Automation\SeleniumWebDriver\OpencartV1.0\crossbrowser.xml"
+10:48:23.209 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Automation\SeleniumWebDriver\OpencartV1.0\crossbrowser.xml
+
+10:48:38.405 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+10:48:39.005 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+10:48:40.410 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+10:48:40.514 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+10:48:48.461 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+10:48:50.335 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+10:48:52.963 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+10:48:52.969 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+10:48:58.475 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+10:48:58.693 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+10:49:00.309 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+10:52:00.427 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationTest - Test Failed...
+10:52:00.437 [TestNG-tests-2] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs..
+14:37:09.311 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Automation\SeleniumWebDriver\OpencartV1.0\master.xml"
+14:37:10.631 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Automation\SeleniumWebDriver\OpencartV1.0\master.xml
+
+14:37:21.488 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+14:37:21.912 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+14:37:22.811 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+14:37:22.951 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+14:37:27.557 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+14:37:27.619 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+14:37:32.063 [main] INFO  testCases.TC002_LoginTest - *****Starting TC_002_LoginTest*****
+14:37:33.820 [main] INFO  testCases.TC002_LoginTest - *****Finished TC_002_LoginTest******

@@ -1,0 +1,22 @@
+15:21:19.578 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+15:21:19.660 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+15:21:24.686 [main] INFO  testCases.TC002_LoginTest - *****Starting TC_002_LoginTest*****
+15:21:26.784 [main] INFO  testCases.TC002_LoginTest - *****Finished TC_002_LoginTest******
+15:26:16.764 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Automation\SeleniumWebDriver\OpencartV1.0\master.xml"
+15:26:25.046 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+15:26:25.394 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+15:26:26.233 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+15:26:26.277 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+15:26:28.712 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+15:26:28.810 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+15:26:34.933 [main] INFO  testCases.TC002_LoginTest - *****Starting TC_002_LoginTest*****
+15:26:37.090 [main] INFO  testCases.TC002_LoginTest - *****Finished TC_002_LoginTest******
+15:31:41.646 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Automation\SeleniumWebDriver\OpencartV1.0\master.xml"
+15:31:47.502 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Starting TC001_AccountRegistrationTest*****
+15:31:47.791 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on my account link
+15:31:48.556 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on the register link
+15:31:48.562 [main] INFO  testCases.TC001_AccountRegistrationTest - providing customer details
+15:31:50.311 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected message..
+15:31:50.358 [main] INFO  testCases.TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest*****
+15:31:53.541 [main] INFO  testCases.TC002_LoginTest - *****Starting TC_002_LoginTest*****
+15:31:55.255 [main] INFO  testCases.TC002_LoginTest - *****Finished TC_002_LoginTest******
