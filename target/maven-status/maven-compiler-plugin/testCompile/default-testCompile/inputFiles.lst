@@ -7,6 +7,7 @@ D:\Automation\SeleniumWebDriver\OpencartV1.0\src\test\java\testBase\BaseClass.ja
 D:\Automation\SeleniumWebDriver\OpencartV1.0\src\test\java\testCases\TC001_AccountRegistrationTest.java
 D:\Automation\SeleniumWebDriver\OpencartV1.0\src\test\java\testCases\TC002_LoginTest.java
 D:\Automation\SeleniumWebDriver\OpencartV1.0\src\test\java\testCases\TC003_LoginDDT.java
+D:\Automation\SeleniumWebDriver\OpencartV1.0\src\test\java\testCases\TC004_Search.java
 D:\Automation\SeleniumWebDriver\OpencartV1.0\src\test\java\utilities\DataProviders.java
 D:\Automation\SeleniumWebDriver\OpencartV1.0\src\test\java\utilities\ExcelUtility.java
 D:\Automation\SeleniumWebDriver\OpencartV1.0\src\test\java\utilities\ExtentReportManager.java
